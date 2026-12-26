@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <title>Fable 5.2 — Free Community Edition</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="mark" aria-hidden="true">F</div>
+      <div class="title">
+        <h1>Fable 5.2</h1>
+        <p>Free Community Edition · Superpowerful v2.2.1 · open source · local</p>
+      </div>
+      <span id="mode" class="mode">Checking…</span>
+    </header>
+
+    <section class="controls" aria-label="AI controls">
+      <label>Model
+        <select id="model"></select>
+      </label>
+      <label>Mode
+        <select id="modeSelect">
+          <option value="general">General</option>
+          <option value="deep">Deep Think</option>
+          <option value="coding">Coding</option>
+          <option value="study">Study / Teacher</option>
+          <option value="writing">Writing</option>
+          <option value="hindi">Hindi / Hinglish</option>
+          <option value="research">Research</option>
+          <option value="business">Business</option>
+        </select>
+      </label>
+      <label class="range">Creativity <span id="tempValue">0.7</span>
+        <input id="temperature" type="range" min="0" max="1.5" step="0.1" value="0.7">
+      </label>
+      <label class="toggle"><input id="deep" type="checkbox"> Deep Think ×2</label>
+      <label class="toggle"><input id="web" type="checkbox"> Web research</label>
+    </section>
+
+    <div class="toolbar">
+      <button id="newChat" type="button">＋ New chat</button>
+      <button id="exportChat" type="button">Export</button>
+      <button id="speak" type="button">🔊 Listen</button>
+      <span id="hint">Bigger model = smarter, but needs more RAM. Try <code>/help</code></span>
+    </div>
+
+    <section id="chat" class="chat" aria-live="polite"></section>
+
+    <div class="suggestions">
+      <button type="button">/calc 25*48 + sqrt(144)</button>
+      <button type="button">Mujhe quantum computing simple Hinglish me samjhao</button>
+      <button type="button">Write Python code for a to-do app</button>
+      <button type="button">Give me a 30-day plan to learn English speaking</button>
+    </div>
+
+    <form id="form">
+      <label class="attach" title="Attach a text or code file">
+        📎
+        <input id="file" type="file" accept=".txt,.md,.csv,.json,.py,.js,.html,.css,.java,.c,.cpp,.log,text/*" hidden>
+      </label>
+      <button id="mic" type="button" title="Voice input">🎤</button>
+      <label class="sr-only" for="input">Message Fable</label>
+      <textarea id="input" rows="2" placeholder="Message Fable 5.2…  (Enter to send, Shift+Enter for new line)" required></textarea>
+      <button id="send" type="submit">Send</button>
+    </form>
+    <p id="attachment" class="attachment" hidden></p>
+
+    <footer>Unofficial community project. Not Claude and not made by Anthropic. Chats are saved only in your browser.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

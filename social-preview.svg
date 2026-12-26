@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0618"/>
+      <stop offset="0.55" stop-color="#1a1058"/>
+      <stop offset="1" stop-color="#3b0a2a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb830"/>
+      <stop offset="1" stop-color="#ff5e7a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1080" cy="110" r="220" fill="#6c4dff" opacity="0.28"/>
+  <circle cx="140" cy="560" r="200" fill="#ff2e4d" opacity="0.20"/>
+  <text x="90" y="215" font-family="Segoe UI, Arial, sans-serif" font-size="104" font-weight="800" fill="#ffffff">Fable 5.2</text>
+  <text x="94" y="300" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="url(#gold)">Free Community Edition</text>
+  <text x="94" y="385" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#cfd2ff">Free open-source AI chat for everyone</text>
+  <text x="94" y="440" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#9aa0d8">Streaming · 8 modes · Deep Think · Voice · Files</text>
+  <text x="94" y="525" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">No account · No API key · No cost</text>
+  <text x="94" y="575" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#9aa0d8">Runs 100% locally with free Ollama models · MIT licence</text>
+</svg>
