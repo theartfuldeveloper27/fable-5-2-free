@@ -49,6 +49,14 @@ knows things up to its training date unless you enable web research.
 
 ## 🚀 Quick start (2 minutes)
 
+### 🎬 Watch the 30-second setup guide
+
+[![Fable 5.2 step-by-step setup guide](assets/setup-guide.gif)](assets/setup-guide.mp4)
+
+The animation above shows every setup step. Click it to open the
+[full setup video with sound](assets/setup-guide.mp4), or follow the same
+steps in writing below.
+
 ### Step 1 — Download this project (no Git needed)
 
 1. On this GitHub page, click the green **Code** button (top right of the
@@ -233,6 +241,7 @@ check the model page on Ollama before commercial use.
 ├── .github/workflows/test.yml          # CI on every push
 ├── start-windows.bat                   # 1-click launcher (Windows)
 ├── start-mac-linux.sh                  # 1-click launcher (Mac/Linux)
+├── assets/setup-guide.gif / .mp4       # 30-second setup guide video
 ├── README_HINDI.md                     # Hindi/Hinglish guide 🇮🇳
 ├── GITHUB_LAUNCH.md                    # Launch kit (description, topics, release notes)
 ├── CONTRIBUTING.md / CHANGELOG.md
