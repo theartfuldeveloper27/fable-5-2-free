@@ -4,7 +4,7 @@ Copy-paste ready hai. Repo banate time ye sab use karna.
 
 ## Repository
 
-- **Name:** `claude5-2free`
+- **Name:** `fable-5-2-free`
 - **Visibility:** Public
 - **Description:** Free, open-source AI chat for everyone — streaming replies, 8 specialist modes, Deep Think self-review, voice & file questions. Runs 100% locally with free Ollama models. No account, no API key, no cost.
 - **Topics:** `ai`, `chatbot`, `ollama`, `open-source`, `llm`, `local-ai`,
@@ -34,11 +34,11 @@ Copy-paste ready hai. Repo banate time ye sab use karna.
 > open-source AI chat jo koi bhi apne computer par chala sakta hai.
 > Streaming replies, 8 specialist modes, Deep Think, voice, file questions —
 > bina account, bina API key, bina paise. Hindi guide bhi hai 🇮🇳
-> Try karo, fork karo, aur behtar banao: https://github.com/theartfuldeveloper27/claude5-2free
+> Try karo, fork karo, aur behtar banao: https://github.com/theartfuldeveloper27/fable-5-2-free
 
 ## Upload checklist
 
-- [ ] Repo public hai — https://github.com/theartfuldeveloper27/claude5-2free
+- [ ] Repo public hai — https://github.com/theartfuldeveloper27/fable-5-2-free
 - [ ] Description + topics lage hain
 - [x] README me asli GitHub username hai (theartfuldeveloper27)
 - [ ] Release `v2.2.1` zip ke saath publish hai

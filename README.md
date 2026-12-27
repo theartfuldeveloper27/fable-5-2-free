@@ -64,14 +64,14 @@ steps in writing below.
 2. Click **Download ZIP**.
 3. Open your **Downloads** folder and **unzip / extract** the file
    (Windows: right-click → *Extract All*; Mac: double-click the zip).
-4. Open the extracted `claude5-2free` folder — everything you need is
+4. Open the extracted `fable-5-2-free` folder — everything you need is
    inside it.
 
 Or, if you use Git:
 
 ```bash
-git clone https://github.com/theartfuldeveloper27/claude5-2free.git
-cd claude5-2free
+git clone https://github.com/theartfuldeveloper27/fable-5-2-free.git
+cd fable-5-2-free
 ```
 
 ### Step 2 — Start the app (1 click, nothing to install first)
